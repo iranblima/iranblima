@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="Iran Lima — Engenheiro de Software · Full Stack" width="100%">
 </p>
 
-Engenheiro de software full stack. Transformo problemas de negócio em sistemas que funcionam em produção: da conversa com quem usa até a arquitetura, o código e a operação. Tenho experiência nos setores público e privado e uso IA tanto dentro dos produtos quanto no meu processo de desenvolvimento.
+Engenheiro de software full stack. Resolvo problemas de negócio com sistemas que funcionam em produção: da conversa com quem usa até a arquitetura, o código e a operação. Tenho experiência nos setores público e privado e uso IA tanto dentro dos produtos quanto no meu processo de desenvolvimento.
 
 ## Áreas de atuação
 - **Do problema à solução:** entendo o processo, desenho a arquitetura e entrego por etapas, com valor visível em cada uma
