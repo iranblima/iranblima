@@ -1,6 +1,6 @@
 # Iran Lima
 
-Desenvolvedor Full Stack. Construo sistemas para o setor público e privado, do banco ao front, e uso IA (Claude) no produto e no meu processo de desenvolvimento.
+Desenvolvedor Full Stack. Experiência com sistemas no setor público e privado, do banco ao front, e uso IA no produto e no meu processo de desenvolvimento.
 
 **Stack:** Java · Spring Boot · PostgreSQL · RabbitMQ · Keycloak · Angular · React · Next.js · Node/NestJS · Flutter · Docker · AWS
 
