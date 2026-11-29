@@ -7,7 +7,7 @@ Engenheiro de software full stack. Transformo problemas de negócio em sistemas 
 ## Áreas de atuação
 - **Do problema à solução:** entendo o processo, desenho a arquitetura e entrego por etapas, com valor visível em cada uma
 - **IA aplicada a negócios:** automação de processos e documentos com LLMs, com validação e revisão humana onde o erro custa caro
-- **Desenvolvimento acelerado por IA:** agentes de código guiados por especificação e verificação, para ter velocidade sem perder o controle
+- **Desenvolvimento assistido por IA:** spec-driven development com agentes de código (Claude Code), contexto de projeto versionado (`CLAUDE.md`), guardrails determinísticos (permissões restritas e hooks de pré-execução) e verificação contínua no CI: testes automatizados, secret scanning e revisão humana por PR
 - **Sistemas confiáveis:** integrações, mensageria, segurança e dados sensíveis tratados com cuidado
 
 ## Stack
