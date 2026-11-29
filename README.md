@@ -4,9 +4,9 @@
 
 Engenheiro de software full stack. Resolvo problemas de negócio com sistemas que funcionam em produção: da conversa com quem usa até a arquitetura, o código e a operação. Tenho experiência nos setores público e privado e uso IA tanto dentro dos produtos quanto no meu processo de desenvolvimento.
 
-## Áreas de atuação
+## Competências
 - **Do problema à solução:** entendo o processo, desenho a arquitetura e entrego por etapas, com valor visível em cada uma
-- **IA aplicada a negócios:** automação de processos e documentos com LLMs, com validação e revisão humana onde o erro custa caro
+- **IA aplicada a negócios: extração e classificação de documentos com LLMs e RAG com embeddings e busca vetorial, sempre com validação e revisão humana onde o erro custa caro
 - **Sistemas confiáveis:** integrações, mensageria, segurança e dados sensíveis tratados com cuidado
 
 ## Stack
