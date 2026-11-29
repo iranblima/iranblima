@@ -6,7 +6,7 @@ Engenheiro de software full stack. Resolvo problemas de negócio com sistemas qu
 
 ## Competências
 - **Do problema à solução:** entendo o processo, desenho a arquitetura e entrego por etapas, com valor visível em cada uma
-- **IA aplicada a negócios: extração e classificação de documentos com LLMs e RAG com embeddings e busca vetorial, sempre com validação e revisão humana onde o erro custa caro
+- **IA aplicada a negócios:** extração e classificação de documentos com LLMs e RAG com embeddings e busca vetorial, sempre com validação e revisão humana onde o erro custa caro
 - **Sistemas confiáveis:** integrações, mensageria, segurança e dados sensíveis tratados com cuidado
 
 ## Stack
