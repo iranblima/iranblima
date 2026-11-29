@@ -1,12 +1,14 @@
 # Iran Lima
 
-Desenvolvedor Full Stack. Experiência com sistemas no setor público e privado, do banco ao front, e uso IA no produto e no meu processo de desenvolvimento.
+Engenheiro de soluções full stack. Transformo problemas de negócio em sistemas que funcionam em produção: da conversa com quem usa até a arquitetura, o código e a operação. Tenho experiência nos setores público e privado e uso IA tanto dentro dos produtos quanto no meu processo de desenvolvimento.
 
-**Stack:** Java · Spring Boot · PostgreSQL · RabbitMQ · Keycloak · Angular · React · Next.js · Node/NestJS · Flutter · Docker · AWS
+## O que eu faço
+- **Do problema à solução:** entendo o processo, desenho a arquitetura e entrego por etapas, com valor visível em cada uma
+- **IA aplicada a negócios:** automação de processos e documentos com LLMs, com validação e revisão humana onde o erro custa caro
+- **Desenvolvimento acelerado por IA:** agentes de código guiados por especificação e verificação, para ter velocidade sem perder o controle
+- **Sistemas confiáveis:** integrações, mensageria, segurança e dados sensíveis tratados com cuidado
 
-## Como trabalho
-- Especificação antes do código, entregas pequenas e revisadas
-- Segurança desde o início: OAuth2/OIDC, isolamento por tenant, segredos fora do repositório
-- IA com guardrails: regras de projeto, revisão humana e verificação automática no CI
+## Stack
+Java · Spring Boot · Node/NestJS · Angular · React · Next.js · Flutter · PostgreSQL · RabbitMQ · Docker · AWS · Claude / LLMs
 
 📫 [LinkedIn](https://www.linkedin.com/in/iran-barros-lima-607161209/)
